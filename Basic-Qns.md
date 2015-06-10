@@ -1,0 +1,8 @@
+* How are values passed in Java? By value or by reference?  
+* What is the difference between a set and a map? Can you place a set inside a map?  
+* Find the Least common ancestor for two given nodes in a tree.
+* How do you check if a string is palindrome or not?  
+* Tell me about MVC architecture?  
+* OOP concepts like ( polymorphism , inheritance and encapsulation) 
+* Given a string print the oldest repeating character and newest none repeating character
+* Given a string of open and close brackets return whether the number of open and close brackets match or not
