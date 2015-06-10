@@ -1,4 +1,4 @@
-* How are values passed in Java? By value or by reference?  
+* [How are values passed in Java? By value or by reference?](http://stackoverflow.com/questions/40480/is-java-pass-by-reference-or-pass-by-value) ANS: **Value**  
 * What is the difference between a set and a map? Can you place a set inside a map?  
 * Find the Least common ancestor for two given nodes in a tree.
 * How do you check if a string is palindrome or not?  
