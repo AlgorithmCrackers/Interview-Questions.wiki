@@ -6,3 +6,6 @@
 * OOP concepts like ( polymorphism , inheritance and encapsulation) 
 * Given a string print the oldest repeating character and newest none repeating character
 * Given a string of open and close brackets return whether the number of open and close brackets match or not
+* Given two binary trees check if one is subtree of other.
+* Verify if given series is a Fibonacci series or not.
+* Reverse a doubly linked list.
