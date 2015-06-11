@@ -6,7 +6,7 @@
 * OOP concepts like ( polymorphism , inheritance and encapsulation) 
 * Given a string print the oldest repeating character and [newest non-repeating character](http://codereview.stackexchange.com/questions/45228/write-a-function-to-find-the-first-non-repeated-character-in-a-string)
 * Given a string of open and close brackets return whether the number of open and close brackets match or not
-* Given two binary trees check if one is subtree of other.
+* [Given two binary trees check if one is subtree of other.](http://www.geeksforgeeks.org/check-if-a-binary-tree-is-subtree-of-another-binary-tree/)
 * [Verify if given series is a Fibonacci series or not.](http://www.guideforschool.com/1905171-java-program-to-check-if-a-number-is-in-fibonacci-series-or-not/)
 
 ## Linked List
