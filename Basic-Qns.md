@@ -4,7 +4,7 @@
 * [How do you check if a string is palindrome or not?](http://stackoverflow.com/questions/8444710/easiest-way-to-check-if-a-string-is-palindrome)  
 * Tell me about MVC architecture?  
 * OOP concepts like ( polymorphism , inheritance and encapsulation) 
-* Given a string print the oldest repeating character and newest non-repeating character
+* Given a string print the oldest repeating character and [newest non-repeating character](http://www.geeksforgeeks.org/given-a-string-find-its-first-non-repeating-character/)
 * Given a string of open and close brackets return whether the number of open and close brackets match or not
 * Given two binary trees check if one is subtree of other.
 * [Verify if given series is a Fibonacci series or not.](http://www.guideforschool.com/1905171-java-program-to-check-if-a-number-is-in-fibonacci-series-or-not/)
