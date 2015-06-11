@@ -8,4 +8,7 @@
 * Given a string of open and close brackets return whether the number of open and close brackets match or not
 * Given two binary trees check if one is subtree of other.
 * Verify if given series is a Fibonacci series or not.
-* Reverse a doubly linked list.
+
+## Linked List
+* [Reverse a doubly linked list](http://www.geeksforgeeks.org/reverse-a-doubly-linked-list/)
+* [Rverse a linked list](http://www.geeksforgeeks.org/write-a-function-to-reverse-the-nodes-of-a-linked-list/)
