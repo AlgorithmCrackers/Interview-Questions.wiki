@@ -7,7 +7,7 @@
 * Given a string print the oldest repeating character and newest none repeating character
 * Given a string of open and close brackets return whether the number of open and close brackets match or not
 * Given two binary trees check if one is subtree of other.
-* Verify if given series is a Fibonacci series or not.
+* [Verify if given series is a Fibonacci series or not.](http://www.guideforschool.com/1905171-java-program-to-check-if-a-number-is-in-fibonacci-series-or-not/)
 
 ## Linked List
 * [Reverse a doubly linked list](http://www.geeksforgeeks.org/reverse-a-doubly-linked-list/)
