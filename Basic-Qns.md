@@ -1,7 +1,7 @@
 * [How are values passed in Java? By value or by reference?](http://stackoverflow.com/questions/40480/is-java-pass-by-reference-or-pass-by-value) **Value**  
 * What is the difference between a set and a map? Can you place a set inside a map?  
 * Find the Least common ancestor for two given nodes in a tree.
-* How do you check if a string is palindrome or not?  
+* [How do you check if a string is palindrome or not?](http://stackoverflow.com/questions/8444710/easiest-way-to-check-if-a-string-is-palindrome)  
 * Tell me about MVC architecture?  
 * OOP concepts like ( polymorphism , inheritance and encapsulation) 
 * Given a string print the oldest repeating character and newest none repeating character
