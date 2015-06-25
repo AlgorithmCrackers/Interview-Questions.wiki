@@ -12,3 +12,6 @@
 ## Linked List
 * [Reverse a doubly linked list](http://www.geeksforgeeks.org/reverse-a-doubly-linked-list/)
 * [Reverse a linked list](http://www.geeksforgeeks.org/write-a-function-to-reverse-the-nodes-of-a-linked-list/)
+
+## HashMaps
+* [LinkedHashMaps -> Explain!](http://stackoverflow.com/a/17708526/3394023)
