@@ -15,3 +15,6 @@
 
 ## HashMaps
 * [LinkedHashMaps -> Explain!](http://stackoverflow.com/a/17708526/3394023)
+
+## Strings
+* Write  a  program  to  determine  whether  an  input  string  x  is  a  substring  of  another  input  string  y.  (For  example, "bat"  is  a  substring  of  "abate", but  not  of  "beat".) 
