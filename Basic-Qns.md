@@ -9,6 +9,9 @@
 * [Given two binary trees check if one is subtree of other.](http://www.geeksforgeeks.org/check-if-a-binary-tree-is-subtree-of-another-binary-tree/)
 * [Verify if given series is a Fibonacci series or not.](http://www.guideforschool.com/1905171-java-program-to-check-if-a-number-is-in-fibonacci-series-or-not/)
 
+## Sorting
+* [ Given an array which consists of only 0, 1 and 2 while there are repetitions for all of them. Sort them. |MIT - see counting sort|](http://courses.csail.mit.edu/6.006/fall11/lectures/lecture7.pdf)
+
 ## Linked List
 * [Reverse a doubly linked list](http://www.geeksforgeeks.org/reverse-a-doubly-linked-list/)
 * [Reverse a linked list](http://www.geeksforgeeks.org/write-a-function-to-reverse-the-nodes-of-a-linked-list/)
