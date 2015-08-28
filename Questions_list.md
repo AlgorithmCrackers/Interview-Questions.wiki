@@ -22,8 +22,8 @@
 ## Strings
 * [Find the first non-repeated character in a String](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/FindTheFirstNonRepetitiveChar)
 * [Reverse a String iteratively and recursively](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/StringReverseInPlace)
-* Determine if 2 Strings are anagrams
-* Check if String is a palindrome
+* [Determine if 2 Strings are anagrams](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/isAnagram)
+* [Check if String is a palindrome](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/isPalindrome)
 * Check if a String is composed of all unique characters
 * Determine if a String is an int or a double
 * HARD: Find the shortest palindrome in a String
