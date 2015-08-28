@@ -21,7 +21,7 @@
 
 ## Strings
 * [Find the first non-repeated character in a String](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/FindTheFirstNonRepetitiveChar)
-* Reverse a String iteratively and recursively
+* [Reverse a String iteratively and recursively](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/StringReverseInPlace)
 * Determine if 2 Strings are anagrams
 * Check if String is a palindrome
 * Check if a String is composed of all unique characters
