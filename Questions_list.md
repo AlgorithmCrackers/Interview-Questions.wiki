@@ -20,7 +20,7 @@
 * HARD: Given a 2D array of 1s and 0s, count the number of "islands of 1s" (e.g. groups of connecting 1s)
 
 ## Strings
-* Find the first non-repeated character in a String
+* [Find the first non-repeated character in a String](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/FindTheFirstNonRepetitiveChar)
 * Reverse a String iteratively and recursively
 * Determine if 2 Strings are anagrams
 * Check if String is a palindrome
