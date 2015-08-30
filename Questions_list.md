@@ -24,7 +24,7 @@
 * [Reverse a String iteratively and recursively](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/StringReverseInPlace)
 * [Determine if 2 Strings are anagrams](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/isAnagram)
 * [Check if String is a palindrome](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/isPalindrome)
-* Check if a String is composed of all unique characters
+* [Check if a String is composed of all unique characters](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/checkForUniqueCharacters)
 * Determine if a String is an int or a double
 * HARD: Find the shortest palindrome in a String
 * HARD: Print all permutations of a String
