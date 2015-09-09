@@ -20,14 +20,14 @@
 * HARD: Given a 2D array of 1s and 0s, count the number of "islands of 1s" (e.g. groups of connecting 1s)
 
 ## Strings
-* [Find the first non-repeated character in a String](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/FindTheFirstNonRepetitiveChar)
-* [Reverse a String iteratively and recursively](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/StringReverseInPlace)
-* [Determine if 2 Strings are anagrams](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/isAnagram)
-* [Check if String is a palindrome](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/isPalindrome)
-* [Check if a String is composed of all unique characters](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/String/checkForUniqueCharacters)
+* [Find the first non-repeated character in a String](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/01_Strings/FindTheFirstNonRepetitiveChar)
+* [Reverse a String iteratively and recursively](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/01_Strings/StringReverseInPlace)
+* [Determine if 2 Strings are anagrams](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/01_Strings/isAnagram)
+* [Check if String is a palindrome](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/01_Strings/isPalindrome)
+* [Check if a String is composed of all unique characters](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/01_Strings/checkForUniqueCharacters)
 * Determine if a String is an int or a double
 * HARD: Find the shortest palindrome in a String
-* [HARD: Print all permutations of a String](https://github.com/AlgorithmCrackers/Interview-Questions/blob/master/String/Permutation/Solution.py) -  [SO](http://stackoverflow.com/questions/4240080/generating-all-permutations-of-a-given-string)
+* [HARD: Print all permutations of a String](https://github.com/AlgorithmCrackers/Interview-Questions/blob/master/01_Strings/Permutation/Solution.py) -  [SO](http://stackoverflow.com/questions/4240080/generating-all-permutations-of-a-given-string)
 * HARD: Given a single-line text String and a maximum width value, write the function 'String justify(String text, int maxWidth)' that formats the input text using full-justification, i.e., extra spaces on each line are equally distributed between the words; the first word on each line is flushed left and the last word on each line is flushed right
 
 ## Trees
