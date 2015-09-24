@@ -21,3 +21,6 @@
 
 ## Strings
 * Write  a  program  to  determine  whether  an  input  string  x  is  a  substring  of  another  input  string  y.  (For  example, "bat"  is  a  substring  of  "abate", but  not  of  "beat".) 
+
+## JavaScript
+* [Difference between var and let?](http://stackoverflow.com/questions/762011/javascript-let-keyword-vs-var-keyword)
