@@ -15,9 +15,11 @@
 * Implement parseInt
 * Implement squareroot function
 * Implement an exponent function (bonus: now try in log(n) time)
+* [Given an array of unknown size, reverse the positive numbers (before a negative marker) in the array.](https://github.com/AlgorithmCrackers/Interview-Questions/blob/6610190f601c0dec148fcf82f541077875e3a2ae/00_Arrays/kLargestNumbers/Solution.java)
 * Write a multiply function that multiples 2 integers without using *
 * HARD: Given a function rand5() that returns a random int between 0 and 5, implement rand7()
 * HARD: Given a 2D array of 1s and 0s, count the number of "islands of 1s" (e.g. groups of connecting 1s)
+
 
 ## Strings
 * [Find the first non-repeated character in a String](https://github.com/AlgorithmCrackers/Interview-Questions/tree/master/01_Strings/FindTheFirstNonRepetitiveChar)
