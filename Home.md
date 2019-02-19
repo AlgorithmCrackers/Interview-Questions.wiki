@@ -4,4 +4,5 @@ Welcome to the Interview-Questions wiki!
 * [India - Flipkart & Amazon](http://qr.ae/7uTjuI)
 
 ## List of All Questions:
-[Question List] (https://github.com/AlgorithmCrackers/Interview-Questions/wiki/Questions_list)
+
+[Question List](http://github.com/AlgorithmCrackers/Interview-Questions/wiki/Questions_list)
